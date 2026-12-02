@@ -1,0 +1,22 @@
+{
+    "name": "Digitia.Lab.Runtime",
+    "rootNamespace": "Digitia.Lab",
+    "references": [
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "DIGITIA_INPUT_SYSTEM"
+        }
+    ],
+    "noEngineReferences": false
+}
